@@ -7,7 +7,9 @@ BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 
 STOCKS = {
-    "2330.TW": "台積電"
+    "2330.TW": "台積電",
+    "1101.TW": "台泥"
+
 }
 
 def get_stock_message():
